@@ -1,0 +1,17 @@
+{
+  "panoramas": [
+    {
+      "id": "anguish-govbuilding-interior",
+      "name": "Anguish government building interior",
+      "coordinates": { "x": -557, "z": 466 },
+      "faces": [
+        "anguish-govbuilding-interior/panorama_0.png",
+        "anguish-govbuilding-interior/panorama_1.png",
+        "anguish-govbuilding-interior/panorama_2.png",
+        "anguish-govbuilding-interior/panorama_3.png",
+        "anguish-govbuilding-interior/panorama_4.png",
+        "anguish-govbuilding-interior/panorama_5.png"
+      ]
+    }
+  ]
+}
