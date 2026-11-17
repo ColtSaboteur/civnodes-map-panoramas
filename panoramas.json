@@ -3,6 +3,7 @@
     {
       "id": "anguish-govbuilding-interior",
       "name": "Anguish government building interior",
+      "uploadedAt": "2026-11-16",
       "coordinates": { "x": -557, "z": 466 },
       "faces": [
         "anguish-govbuilding-interior/panorama_0.png",
